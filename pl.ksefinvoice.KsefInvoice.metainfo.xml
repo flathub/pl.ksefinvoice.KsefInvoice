@@ -109,6 +109,16 @@
   <url type="donation">https://buycoffee.to/jarekd</url>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="1.0.54" date="2027-12-29">
+      <description>
+        <ul>
+          <li>KSeF (uwierzytelnianie, nowe wytyczne): Pobieranie statusu uwierzytelniania korzysta z rewizji <code>GET /auth/rev2/{referenceNumber}</code> zamiast operacji wycofywanej 15.06.2027. Zaktualizowano również wywołania w pomocniczym skrypcie certyfikatowym.</li>
+          <li>Rozrachunki (obsługa zbiorczego identyfikatora płatności KSeF, na podstawie https://ksef.podatki.gov.pl/identyfikator-zbiorczy/): Tytuł przelewu dla pojedynczej faktury zawiera jej numer KSeF zamiast numeru dokumentu. Akcje z menu kontekstowego i kolumny działają na zaznaczonych rozrachunkach jednego kontrahenta, uwzględniając korekty i dołączając faktury korygowane jako osobne pozycje.</li>
+          <li>Możliwość pobrania identyfikatora możliwe z poziomu menu modułu rozrachunków oraz z poziomu okna informacji o płatności po zaznaczeniu kilku pozycji dokumentów jednego kontrahenta.</li>
+          <li>Możliwość rozliczania płatności na podstawie identyfikatora dodano w głównym oknie modułu rozrachunków.</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.0.53" date="2026-12-23">
       <description>
         <ul>
